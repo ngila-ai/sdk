@@ -1,0 +1,8 @@
+node_modules/
+__pycache__/
+*.egg-info/
+*.tgz
+build/
+dist/
+.venv/
+.env

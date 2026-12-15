@@ -1,0 +1,16 @@
+{
+  "name": "ngila",
+  "version": "0.1.0",
+  "description": "Ngila System One client for Node.js and TypeScript with text, image, audio and video inputs",
+  "license": "MIT",
+  "homepage": "https://ngila.ai/docs/sdk/javascript",
+  "repository": {"type": "git", "url": "git+https://github.com/ngila-ai/sdk.git", "directory": "javascript"},
+  "type": "module",
+  "main": "./ngila.mjs",
+  "types": "./ngila.d.mts",
+  "exports": {".": {"types": "./ngila.d.mts", "default": "./ngila.mjs"}},
+  "files": ["ngila.mjs", "ngila.d.mts", "cli.js"],
+  "bin": {"ngila": "./cli.js"},
+  "scripts": {"test": "node --test test.mjs"},
+  "engines": {"node": ">=22.13.0"}
+}

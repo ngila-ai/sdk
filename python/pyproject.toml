@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ngila"
+dynamic = ["version"]
+description = "Python client for the Ngila System One API with text, image, audio and video inputs"
+readme = "README.md"
+requires-python = ">=3.9"
+license = "MIT"
+
+[project.urls]
+Homepage = "https://ngila.ai"
+Repository = "https://github.com/ngila-ai/sdk"
+Documentation = "https://ngila.ai/docs/sdk/python"
+
+[project.scripts]
+ngila = "ngila:main"
+
+[tool.setuptools]
+py-modules = ["ngila"]
+
+[tool.setuptools.dynamic]
+version = {attr = "ngila.__version__"}
